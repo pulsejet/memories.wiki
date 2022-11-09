@@ -18,6 +18,20 @@ To enable support for high resolution images, you need to update Nextcloud's `co
 'preview_max_filesize_image' => 256,
 ```
 
+## Video Transcoding
+
+Memories bundles a [transcoding server](https://github.com/m1k1o/go-transcode) with HLS capabilites for adaptive streaming. You need to configure transcoding to be able to play any videos.
+
+```bash
+occ memories:video-setup
+```
+
+Read the following considerations carefully regarding transcoding:
+1. In general, transcoding can be very compute intensive. If you run Nextcloud on a raspberry pi, it might not work well for you.
+1. If you use external storage, transcoding might be very slow or not work at all. In this case, run setup again to disable it.
+1. If transcoding fails, the video player will fall back to the original video stream.
+1. For better performance, you may configure the transcoder to use Intel Quicksync (recommended) on Intel CPUs or NVIDIA GPUs. For more ideas, see the documentation [here](https://github.com/m1k1o/go-transcode). If you run Nextcloud in docker, you need to pass the `/dev/dri` device to the container.
+
 ## Recommended Apps
 
 - [Preview Generator](https://github.com/rullzer/previewgenerator) - For pre-generating image previews (**strongly recommended**)
