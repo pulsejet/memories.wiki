@@ -29,6 +29,7 @@ occ memories:video-setup
 Read the following considerations carefully regarding transcoding:
 1. In general, transcoding can be very compute intensive. If you run Nextcloud on an RPi, it might not work for you.
 1. If you use external storage, transcoding might be very slow or not work at all. In this case, run setup again to disable it.
+1. Make sure there is a lot of space available in `/tmp` for the transcoded files. You may want to periodically clear the caches at `/tmp/transcoder/data` and `/tmp/transcoder/cache` if these get too large.
 1. If transcoding fails, the video player will fall back to the original video stream.
 1. For better performance, you may configure the transcoder to use Intel Quicksync (recommended) on Intel CPUs or NVIDIA GPUs. For more ideas, see the documentation [here](https://github.com/m1k1o/go-transcode). If you run Nextcloud in docker, you need to pass the `/dev/dri` device to the container.
 
