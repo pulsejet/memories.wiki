@@ -20,7 +20,7 @@ To enable support for high resolution images, you need to update Nextcloud's `co
 
 ## Video Transcoding
 
-Memories bundles a [transcoding server](https://github.com/m1k1o/go-transcode) with HLS capabilites for adaptive streaming. You need to configure transcoding to be able to play any videos.
+Memories bundles a [transcoding server](https://github.com/m1k1o/go-transcode) with HLS capabilites for adaptive streaming. You need to configure transcoding to be able to play any videos. HLS enables the browser to download the video as small chunks and in resolutions adaptive to the connection speed. As a result, this is usually expected to have a major boost in video experience and performance.
 
 ```bash
 occ memories:video-setup
