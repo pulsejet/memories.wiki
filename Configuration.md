@@ -26,6 +26,8 @@ Memories bundles a [transcoding server](https://github.com/m1k1o/go-transcode) w
 occ memories:video-setup
 ```
 
+Reboot the server after reconfiguring.
+
 Read the following considerations carefully regarding transcoding:
 1. In general, transcoding can be very compute intensive. If you run Nextcloud on an RPi, it might not work for you.
 1. If you use external storage, transcoding might be very slow or not work at all. In this case, run setup again to disable it.
