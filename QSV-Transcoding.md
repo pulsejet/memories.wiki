@@ -33,7 +33,7 @@ RUN apt-get update && \
 
 In some cases, you may need to build the drivers and `ffmpeg` from source. For example, the available version of the media driver for the current debian image used by Nextcloud only supports upto Ice Lake CPUs. [This recipe](https://gist.github.com/pulsejet/4d81c1356703b2c8ba19c1ca9e6f6e50) might be useful.
 
-```
+```Dockerfile
 FROM nextcloud:25
 
 # Enable QSV support
