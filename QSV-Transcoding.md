@@ -3,13 +3,13 @@ Newer Intel processors come with a feature called QuickSync that can significant
 To configure QSV, you need to have `/dev/dri` available to the Nextcloud instance with the `www-data` in the group owning the drivers. You also need the correct drivers and a compatible version of ffmpeg installed.
 
 Ubuntu:
-```
+```bash
 sudo apt-get update
 sudo apt-get install -y intel-media-va-driver-non-free ffmpeg
 ```
 
 Alpine:
-```
+```bash
 apk update
 apk add --no-cache bash ffmpeg libva-utils libva-vdpau-driver libva-intel-driver intel-media-driver mesa-va-gallium
 ```
@@ -54,7 +54,7 @@ If you use Docker, you need to:
 ## linuxserver/nextcloud image
 
 You can add the following to the `docker-compose.yml` file to install the drivers:
-```
+```yaml
     devices:
       - /dev/dri:/dev/dri
     environment:
