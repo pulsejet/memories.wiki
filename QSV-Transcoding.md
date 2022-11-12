@@ -15,7 +15,15 @@ apk add --no-cache bash ffmpeg libva-utils libva-vdpau-driver libva-intel-driver
 ```
 
 If you use Docker, you need to:
-1. Pass the `/dev/dri` device to the container
+1. Pass the `/dev/dri` device to the container. In `docker-compose.yml`:
+    ```yaml
+       app:
+         build: .
+         restart: always
+         devices:
+           - /dev/dri:/dev/dri
+      ...
+   ```
 1. Make sure the right drivers are installed. This can be done using a custom Dockerfile, for example
     ```Dockerfile
     FROM nextcloud:25
