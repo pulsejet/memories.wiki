@@ -21,6 +21,9 @@ If you use Docker, you need to:
 FROM nextcloud:25
 
 RUN apt-get update && \
+    apt-get install -y software-properties-common && \
+    apt-add-repository -y non-free && \
+    apt-get update && \
     apt-get install -y intel-media-va-driver-non-free ffmpeg && \
     rm -rf /var/lib/apt/lists/*
 ```
@@ -28,6 +31,14 @@ RUN apt-get update && \
 
 ## Building drivers and FFmpeg from source
 
-In some cases, you may need to build the drivers and `ffmpeg` from source. [This recipe](https://gist.github.com/pulsejet/4d81c1356703b2c8ba19c1ca9e6f6e50) might be useful on debain-like systems.
+In some cases, you may need to build the drivers and `ffmpeg` from source. For example, the available version of the media driver for the current debian image used by Nextcloud only supports upto Ice Lake CPUs. [This recipe](https://gist.github.com/pulsejet/4d81c1356703b2c8ba19c1ca9e6f6e50) might be useful.
 
-.... update pending
+```
+FROM nextcloud:25
+
+# Enable QSV support
+SHELL ["/bin/bash", "-c"]
+RUN curl https://gist.githubusercontent.com/pulsejet/4d81c1356703b2c8ba19c1ca9e6f6e50/raw/qsv-docker.sh | bash
+
+...
+```
