@@ -17,16 +17,16 @@ apk add --no-cache bash ffmpeg libva-utils libva-vdpau-driver libva-intel-driver
 If you use Docker, you need to:
 1. Pass the `/dev/dri` device to the container
 1. Make sure the right drivers are installed. This can be done using a custom Dockerfile, for example
-```Dockerfile
-FROM nextcloud:25
+    ```Dockerfile
+    FROM nextcloud:25
 
-RUN apt-get update && \
-    apt-get install -y software-properties-common && \
-    apt-add-repository -y non-free && \
-    apt-get update && \
-    apt-get install -y intel-media-va-driver-non-free ffmpeg && \
-    rm -rf /var/lib/apt/lists/*
-```
+    RUN apt-get update && \
+        apt-get install -y software-properties-common && \
+        apt-add-repository -y non-free && \
+        apt-get update && \
+        apt-get install -y intel-media-va-driver-non-free ffmpeg && \
+        rm -rf /var/lib/apt/lists/*
+    ```
 1. Check the output of `/tmp/go-vod.log` if playback has issues
 
 ## Building drivers and FFmpeg from source
