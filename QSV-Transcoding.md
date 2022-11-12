@@ -38,6 +38,9 @@ FROM nextcloud:25
 
 # Enable QSV support
 SHELL ["/bin/bash", "-c"]
+RUN apt-get update && \
+    apt-get install -y sudo curl git && \
+    rm -rf /var/lib/apt/lists/*
 RUN curl https://gist.githubusercontent.com/pulsejet/4d81c1356703b2c8ba19c1ca9e6f6e50/raw/qsv-docker.sh | bash
 
 ...
