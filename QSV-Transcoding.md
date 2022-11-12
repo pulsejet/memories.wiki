@@ -14,6 +14,7 @@ apk update
 apk add --no-cache bash ffmpeg libva-utils libva-vdpau-driver libva-intel-driver intel-media-driver mesa-va-gallium
 ```
 
+## Docker installations
 If you use Docker, you need to:
 1. Pass the `/dev/dri` device to the container. In `docker-compose.yml`:
     ```yaml
