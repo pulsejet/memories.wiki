@@ -28,6 +28,6 @@ RUN apt-get update && \
 
 ## Building drivers and FFmpeg from source
 
-In some cases, you may need to build the drivers and `ffmpeg` from source. [This recipe](https://gist.github.com/pulsejet/4d81c1356703b2c8ba19c1ca9e6f6e50 might be useful on debain-like systems.
+In some cases, you may need to build the drivers and `ffmpeg` from source. [This recipe](https://gist.github.com/pulsejet/4d81c1356703b2c8ba19c1ca9e6f6e50) might be useful on debain-like systems.
 
 .... update pending
