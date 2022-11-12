@@ -34,6 +34,20 @@ If you use Docker, you need to:
         apt-get update && \
         apt-get install -y intel-media-va-driver-non-free ffmpeg && \
         rm -rf /var/lib/apt/lists/*
+
+    COPY start.sh /
+    CMD /start.sh
+    ```
+
+    In `start.sh`,
+    ```bash
+    #!/bin/bash
+    GID=`stat -c "%g" /dev/dri/renderD128`
+    groupadd -g $GID render2 || true # sometimes this is needed
+    GROUP=`getent group $GID | cut -d: -f1`
+    usermod -aG $GROUP www-data
+    
+    php-fpm
     ```
 1. Check the output of `/tmp/go-vod.log` if playback has issues
 
