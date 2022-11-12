@@ -26,4 +26,8 @@ RUN apt-get update && \
 ```
 1. Check the output of `/tmp/go-vod.log` if playback has issues
 
+## Building drivers and FFmpeg from source
+
+In some cases, you may need to build the drivers and `ffmpeg` from source. [This recipe](https://gist.github.com/pulsejet/4d81c1356703b2c8ba19c1ca9e6f6e50 might be useful on debain-like systems.
+
 .... update pending
