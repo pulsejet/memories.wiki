@@ -35,7 +35,7 @@ Read the following considerations carefully regarding transcoding:
 1. If transcoding fails, the video player will fall back to the original video stream. Check the output of `/tmp/go-vod.log`
 1. For (much) better performance, you may configure the transcoder to use Intel QuickSync on compatible CPUs. See [this page](https://github.com/pulsejet/memories/wiki/QSV-Transcoding).
 
-The following extra config options are available (`config.php`). Remember to restart Nextcloud if you change these.
+The following extra config options are available (`config.php`). Remember to restart Nextcloud if you change these and run `pkill go-vod`.
 ```php
 'memories.ffmpeg_path' => '/usr/bin/ffmpeg',
 'memories.ffprobe_path' => '/usr/bin/ffprobe',
