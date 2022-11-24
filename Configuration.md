@@ -26,7 +26,12 @@ Memories bundles a [transcoding server](https://github.com/m1k1o/go-transcode) w
 occ memories:video-setup
 ```
 
-Reboot the server after reconfiguring.
+If using docker, make sure the prompt is interactive
+```
+docker exec -it php occ memories:video-setup
+```
+
+**Reboot the server** after reconfiguring.
 
 Read the following considerations carefully regarding transcoding:
 1. In general, transcoding can be very compute intensive. If you run Nextcloud on an RPi, it might not work for you.
