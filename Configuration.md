@@ -2,8 +2,6 @@ This page contains some extra configuration options and apps that you might want
 
 ## Storage Support
 
-All photos in the memories timeline must be on a single storage backend. For example, you cannot have a mounted directory inside your photos directory.
-
 The app can work with external storage for photos. Just set the mountpoint as the timeline directory.
   - If you add any photos from outside Nextcloud, you must run the scan and index commands.
   - Indexing may be slow, since all files must be downloaded from the storage.
