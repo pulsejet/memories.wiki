@@ -1,12 +1,21 @@
 Memories supports the file types supported by the Nextcloud previews app. If you add support for any one of the file types below, you must run `occ memories:index` to index these files.
 
 ## Enabled by default
+
 ```
 PNG (image/png)
 JPEG (image/jpeg)
 PNG (image/png)
 GIF (image/gif)
 BMP (image/bmp)
+```
+
+These are enabled by having the following in your `config.php`,
+```php
+  'enabledPreviewProviders' =>
+  array (
+    ... => 'OC\\Preview\\Image',
+  ),
 ```
 
 ## HEIC and TIFF
