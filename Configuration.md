@@ -43,6 +43,9 @@ The following extra config options are available (`config.php`). Remember to res
 'memories.ffmpeg_path' => '/usr/bin/ffmpeg',
 'memories.ffprobe_path' => '/usr/bin/ffprobe',
 'memories.tmp_path' => '/tmp',
+
+'memories.qsv' => true,  // enable QSV transcoding with VAAPI
+'memories.nvenc' => true,  // enable GPU transcoding with NVENC
 ```
 
 ## Recommended Apps
