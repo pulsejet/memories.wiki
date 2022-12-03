@@ -16,5 +16,5 @@ This is a list of all options in `config.php` that memories uses
   'memories.ffmpeg_path' => '/usr/bin/ffmpeg',  // path to ffmpeg
   'memories.ffprobe_path' => '/usr/bin/ffprobe',  // path to ffprobe
   'memories.transcoder' => '/var/www/html/apps/memories/exiftool-bin/go-vod-amd64',  // path to go-vod
-  'memories.tmp_path' => '/tmp`,  // path to use for transcoded files (/tmp/go-vod)
+  'memories.tmp_path' => '/tmp',  // path to use for transcoded files (/tmp/go-vod)
 ```
