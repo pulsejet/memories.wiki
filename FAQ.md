@@ -22,4 +22,7 @@ Not yet. The web app is very responsive on mobile. You can use the official Next
 UX and performance. The devil is in the details.
 
 * **It's slow or doesn't work**  
-Make sure you follow the [configuration steps](https://github.com/pulsejet/memories/wiki/Configuration). Unless you have hundreds of thousands of photos on a Raspberry Pi, Memories is very fast. File an issue otherwise.
+Make sure you follow the [configuration steps](https://github.com/pulsejet/memories/wiki/Configuration). Unless you have hundreds of thousands of photos on a Raspberry Pi, Memories should be very fast. File an issue otherwise.
+
+* **Will it run on my system?**  
+In general, if you can run Nextcloud, you should be able to run Memories. File an issue if you run into problems.
