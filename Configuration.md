@@ -1,5 +1,10 @@
 This page contains some extra configuration options and apps that you might want to install for full functionality of memories.
 
+Before you begin, make sure you run,
+```bash
+occ memories:index
+```
+
 ## Storage Support
 
 The app can work with external storage for photos. Just set the mountpoint as the timeline directory.
