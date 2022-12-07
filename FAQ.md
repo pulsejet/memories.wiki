@@ -1,0 +1,25 @@
+A list of commonly asked questions.
+
+* **What apps does Memories compete against?**  
+Commercial cloud photo services. The target is to be better than `X` service provider that you pay $$$ for.
+
+* **Is it production ready?**  
+Yes.
+
+* **Why is it tied to Nextcloud? Isn't this a lot of overhead? Isn't PHP slow?**  
+PHP and Nextcloud have become very fast over the last few years, and running both is very minimal overhead. The power of Memories is integration: the Nextcloud ecosystem provides tons of other apps for extending functionality.
+
+* **Why doesn't it support `<some-feature>` such as XMP tags and advanced metadata editing?**  
+The target user of Memories is not a tech-savvy self-hoster. Most commonly used / available features will be given priority over advanced features, e.g. most useful for professionals or photographers. That doesn't mean to say these features will necessarily not be implemented.
+
+* **Does Memories support a folder structure for storage?**  
+Yes. All photos are stored in a folder structure, and only displayed as a flat timeline. This means you can swap out Memories for any other photo app if you want (no lock-in). You can also view the photos in the folder structure if you desire.
+
+* **Does it have a mobile app?**  
+Not yet. The web app is very responsive on mobile. You can use the official Nextcloud app to auto-upload photos and videos from your device.
+
+* **How is it better than the `Y` FOSS photo manager?**  
+UX and performance. The devil is in the details.
+
+* **It's slow or doesn't work**  
+Make sure you follow the [configuration steps](https://github.com/pulsejet/memories/wiki/Configuration). Unless you have hundreds of thousands of photos on a Raspberry Pi, Memories is very fast. File an issue otherwise.
