@@ -13,7 +13,7 @@ Yes.
 PHP and Nextcloud have become very fast over the last few years, and running both is very minimal overhead. The power of Memories is integration: the Nextcloud ecosystem provides tons of other apps for extending functionality.
 
 * **Why doesn't it support `<some-feature>` such as XMP tags and advanced metadata editing?**  
-The target user of Memories is not a tech-savvy self-hoster. Most commonly used / available features will be given priority over advanced features, e.g. most useful for professionals or photographers. That doesn't mean to say these features will necessarily not be implemented.
+The target user of Memories is not a tech-savvy self-hoster. Most commonly used / available features will be given priority over advanced features, e.g. most useful for professionals / photographers / data hoarders. That doesn't mean to say these features will necessarily not be implemented.
 
 * **Does Memories support a folder structure for storage?**  
 Yes. All photos are stored in a folder structure, and only displayed as a flat timeline. This means you can swap out Memories for any other photo app if you want (no lock-in). You can also view the photos in the folder structure if you desire.
