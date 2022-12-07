@@ -1,7 +1,7 @@
 A list of commonly asked questions.
 
 * **What apps does Memories compete against?**  
-Commercial cloud photo services. The target is to be better than `X` service provider that you pay $$$ for.
+Commercial cloud photo services. The target is to be better than `X` service provider that you pay $$$ for, and be usable by grandma.
 
 * **Is it production ready?**  
 Yes.
