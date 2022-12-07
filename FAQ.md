@@ -6,6 +6,9 @@ Commercial cloud photo services. The target is to be better than `X` service pro
 * **Is it production ready?**  
 Yes.
 
+* **Does it support multiple users and external sharing?**  
+Yes.
+
 * **Why is it tied to Nextcloud? Isn't this a lot of overhead? Isn't PHP slow?**  
 PHP and Nextcloud have become very fast over the last few years, and running both is very minimal overhead. The power of Memories is integration: the Nextcloud ecosystem provides tons of other apps for extending functionality.
 
