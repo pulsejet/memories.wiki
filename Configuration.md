@@ -55,7 +55,7 @@ The following extra config options are available (`config.php`). Remember to res
 
 ## Recommended Apps
 
-- [Preview Generator](https://github.com/rullzer/previewgenerator) - For pre-generating image previews (**required**; please do not file performance bugs if you're not using this app)
+- [Preview Generator](https://github.com/rullzer/previewgenerator) - For pre-generating image previews (**required** for best performance)
 - [Recognize](https://github.com/nextcloud/recognize) - The official Nextcloud app for AI tagging of images and people.
 - [Photos](https://github.com/nextcloud/photos) - The official Nextcloud Photos app, required for albums support.
 
