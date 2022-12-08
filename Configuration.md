@@ -58,7 +58,7 @@ The following extra config options are available (`config.php`). Remember to res
 - [Preview Generator](https://github.com/rullzer/previewgenerator) - For pre-generating image previews (**required** for best performance)
 - [Recognize](https://github.com/nextcloud/recognize) - The official Nextcloud app for AI tagging of images and people.
 - [Photos](https://github.com/nextcloud/photos) - The official Nextcloud Photos app, required for albums support.
-- [facerecognition](https://github.com/matiasdelellis/facerecognition) - An alternative face recognition app, which offers more fine-tuning. The Memories integration is in alpha stage.
+- [facerecognition](https://github.com/matiasdelellis/facerecognition) - An alternative face recognition app, which offers more fine-tuning. Alpha stage integration.
 
 ## Preview Storage Considerations
 
