@@ -4,6 +4,7 @@ This is a list of all options in `config.php` that memories uses
 
 ```php
   'memories.exiftool' => '/var/www/html/apps/memories/exiftool-bin/exiftool-amd64-glibc',  // path to exiftool binary
+  'memories.exiftool_no_local' => false, // do not use packaged binaries of exiftool
   'memories.readonly' => false,  // makes the memories instance readonly
 ```
 
