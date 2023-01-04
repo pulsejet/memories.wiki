@@ -14,7 +14,7 @@ These are enabled by having the following in your `config.php`,
 ```php
   'enabledPreviewProviders' =>
   array (
-    ... => 'OC\\Preview\\Image',
+    'OC\\Preview\\Image',
   ),
 ```
 
@@ -26,8 +26,8 @@ In `config.php`, add,
 ```php
   'enabledPreviewProviders' =>
   array (
-    ... => 'OC\\Preview\\HEIC',
-    ... => 'OC\\Preview\\TIFF',
+    'OC\\Preview\\HEIC',
+    'OC\\Preview\\TIFF',
   ),
 ```
 
@@ -38,10 +38,10 @@ You need to install `ffmpeg` and add the video config to `config.php`
 ```php
   'enabledPreviewProviders' =>
   array (
-    ... => 'OC\\Preview\\Movie',
-    ... => 'OC\\Preview\\MKV',
-    ... => 'OC\\Preview\\MP4',
-    ... => 'OC\\Preview\\AVI',
+    'OC\\Preview\\Movie',
+    'OC\\Preview\\MKV',
+    'OC\\Preview\\MP4',
+    'OC\\Preview\\AVI',
   ),
 ```
 
