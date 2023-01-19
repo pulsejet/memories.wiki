@@ -1,5 +1,7 @@
 Nextcloud comes bundled with an official "Photos" app. This page provides a brief feature comparison between Memories and Photos, and links some relevant issues in the Photos repository. Please open an issue for any inaccuracies.
 
+Note: This does not include "Bugs".
+
 ## Features in Memories missing in Photos
 
 1. **Sorting by Date Taken**: The Photos app sorts images and videos by the file modification time. Memories uses the EXIF data to get the Date Taken, providing for the correct sort order regardless if the files are edited / touched later ([issue](https://github.com/nextcloud/photos/issues/87)).
