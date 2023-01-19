@@ -1,5 +1,8 @@
 A list of commonly asked questions.
 
+* **How is it different from the default Nextcloud Photos app?**  
+Check the full comparison here: https://github.com/pulsejet/memories/wiki/Comparison-of-Memories-with-Nextcloud-Photos
+
 * **What apps does Memories compete against?**  
 Commercial cloud photo services. The target is to be better than `X` service provider that you pay $$$ for, and be usable by grandma.
 
