@@ -1,9 +1,9 @@
-Nextcloud comes bundled with an official "Photos" app. This page provides a brief feature comparison between Memories and Photos, and links some relevant issues. Please open an issue for any inaccuracies.
+Nextcloud comes bundled with an official "Photos" app. This page provides a brief feature comparison between Memories and Photos, and links some relevant issues in the Photos repository. Please open an issue for any inaccuracies.
 
 ## Features in Memories missing in Photos
 
 1. **Sorting by Date Taken**: The Photos app sorts images and videos by the file modification time. Memories uses the EXIF data to get the Date Taken, providing for the correct sort order regardless if the files are edited / touched later ([issue](https://github.com/nextcloud/photos/issues/87)).
-1. **Scrubbable Timeline**: Both apps provide an infinite virtual scroll. However, Photos has no way to jump at any time in the past, and you need to scroll through all photos to get to any point. Memories provides a scroller to directly jump to any date in the timeline.
+1. **Scrubbable Timeline**: Both apps provide an infinite virtual scroll. However, Photos has no way to jump at any time in the past, and you need to scroll through all photos to get to any point. Memories provides a scroller to directly jump to any date in the timeline ([issue](https://github.com/nextcloud/photos/issues/426)).
 1. **Limiting to a single root for Photos**: Memories can scan through photos in a single (or multiple) directory. Photos scans everything the user has ([issue](https://github.com/nextcloud/photos/issues/141)).
 1. **Video Transcoding**: Memories supports all video file formats with live adaptive transcoding. Photos only supports videos compatible with the user's browser at full resolution.
 1. **Archive**: Allows separating photos to a different folder quickly. Photos has no equivalent function.
