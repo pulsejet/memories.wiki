@@ -41,7 +41,7 @@ Read the following considerations carefully regarding transcoding:
 1. If you use external storage, transcoding might be very slow or not work at all. In this case, run setup again to disable it.
 1. Make sure there is a lot of space available in `/tmp` for the transcoded files. You may want to periodically clear the caches at `/tmp/transcoder/data` and `/tmp/transcoder/cache` if these get too large.
 1. If transcoding fails, the video player will fall back to the original video stream. Check the output of `/tmp/go-vod.log`
-1. For (much) better performance, you may configure the transcoder to use Intel QuickSync on compatible CPUs, or GPU encoding on NVIDIA GPUs (v4.9.0+). See [this page](https://github.com/pulsejet/memories/wiki/QSV-Transcoding).
+1. For (much) better performance, you may configure the transcoder to use Intel QuickSync on compatible CPUs, or GPU encoding on NVIDIA GPUs (v4.9.0+). See [this page](https://github.com/pulsejet/memories/wiki/VAAPI-Transcoding).
 
 The following extra config options are available (`config.php`). Remember to restart Nextcloud if you change these and run `pkill go-vod`.
 ```php
@@ -49,8 +49,8 @@ The following extra config options are available (`config.php`). Remember to res
 'memories.ffprobe_path' => '/usr/bin/ffprobe',
 'memories.tmp_path' => '/tmp',
 
-'memories.qsv' => true,  // enable QSV transcoding with VAAPI
-'memories.nvenc' => true,  // enable GPU transcoding with NVENC
+'memories.qsv' => true,  // enable transcoding with VAAPI
+'memories.nvenc' => true,  // enable transcoding with NVENC
 ```
 
 ## Recommended Apps
