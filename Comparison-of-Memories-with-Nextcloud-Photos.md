@@ -1,6 +1,6 @@
 Nextcloud comes bundled with an official "Photos" app. This page provides a brief feature comparison between Memories and Photos, and links some relevant issues in the Photos repository. Please open an issue for any inaccuracies.
 
-Note: This list does and should not include _bugs_.
+Note: This list does not include _bugs_.
 
 ## Features in Memories missing in Photos
 
