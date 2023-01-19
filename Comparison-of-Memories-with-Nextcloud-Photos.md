@@ -1,6 +1,6 @@
 Nextcloud comes bundled with an official "Photos" app. This page provides a brief feature comparison between Memories and Photos, and links some relevant issues in the Photos repository. Please open an issue for any inaccuracies.
 
-Note: This does not include "Bugs".
+Note: This list does and should not include _bugs_.
 
 ## Features in Memories missing in Photos
 
@@ -15,3 +15,8 @@ Note: This does not include "Bugs".
 1. **Advanced Multi-Selection**: Memories supports all multi-selection methods including selecting a day, selecting with Shift+Click and with Touch+Drag. Photos does not support these ([issue](https://github.com/nextcloud/photos/issues/1154), [issue](https://github.com/nextcloud/photos/issues/83))
 
 ## Features in Photos missing in Memories
+
+1. Integration with Nextcloud mobile apps. Unfortunately Nextcloud does not provide a way to integrate thrid party apps into the native apps.
+1. Photos supports uploading photos directly, Memories does not support this function.
+
+## User Experience Comparison
