@@ -53,6 +53,14 @@ The following extra config options are available (`config.php`). Remember to res
 'memories.nvenc' => true,  // enable transcoding with NVENC
 ```
 
+## Reverse Geocoding
+
+Memories (v4.11+) supports reverse geocoding to find the location of photos. To set up geocoding you need to download the planet boundary dataset and store it in the database. This works only on MySQL/MariaDB/Postgres (no SQLite support). To set up, run
+
+```
+occ memories:places-setup
+```
+
 ## Recommended Apps
 
 - [Preview Generator](https://github.com/rullzer/previewgenerator) - For pre-generating image previews (**required** for best performance)
