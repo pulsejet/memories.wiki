@@ -35,7 +35,7 @@ In general, if you can run Nextcloud, you should be able to run Memories. File a
 
 * **How to completely remove Memories? Maybe to reinstall after errors?**
 Uninstall Memories from the app store, then run the following SQL on your database.
-```
+```sql
 DROP TABLE IF EXISTS oc_memories;
 DROP TABLE IF EXISTS oc_memories_livephoto;
 DROP TABLE IF EXISTS oc_memories_mapclusters;
