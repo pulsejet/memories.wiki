@@ -32,3 +32,16 @@ Make sure you follow the [configuration steps](https://github.com/pulsejet/memor
 
 * **Will it run on my system?**  
 In general, if you can run Nextcloud, you should be able to run Memories. File an issue if you run into problems.
+
+* **How to completely remove Memories? Maybe to reinstall after errors?**
+Uninstall Memories from the app store, then run the following SQL on your database.
+```
+DROP TABLE IF EXISTS oc_memories;
+DROP TABLE IF EXISTS oc_memories_livephoto;
+DROP TABLE IF EXISTS oc_memories_mapclusters;
+DROP TABLE IF EXISTS oc_memories_places;
+DROP TABLE IF EXISTS oc_memories_planet;
+DROP TABLE IF EXISTS memories_planet_geometry;
+DROP INDEX IF EXISTS memories_parent_mimetype ON oc_filecache;
+DELETE FROM oc_migrations WHERE app='memories';
+```
