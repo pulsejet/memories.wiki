@@ -32,7 +32,7 @@ This is a list of all options in `config.php` that memories uses
 
   // Path to use for transcoded files (/tmp/go-vod/instanceid)
   // Make sure this has plenty of space
-  'memories.tmp_path' => '/tmp',
+  'memories.tmp_path' => '/tmp/my-dir',
 
   // Port to use for transcoding server
   // Uses 127.0.0.1:47788 by default
