@@ -50,7 +50,7 @@ If you use Docker, you need to:
     
     php-fpm
     ```
-1. Check the output of `/tmp/go-vod.log` if playback has issues
+1. Check the output of `/tmp/go-vod/<instance-id>.log` if playback has issues
 
 ## linuxserver/nextcloud image
 
