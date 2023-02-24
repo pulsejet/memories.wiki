@@ -8,8 +8,8 @@ occ memories:places-setup    # set up reverse geocoding
 ```
 
 If you are using docker, make sure you run these commands with an interactive TTY. For example,
-```
-docker exec -it php occ memories:video-setup
+```bash
+docker exec -it my_nc_container php occ memories:video-setup
             ^^^  <-- this is required
 ```
 
