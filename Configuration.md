@@ -1,8 +1,10 @@
 This page contains some extra configuration options and apps that you might want to install for full functionality of memories.
 
-Before you begin, make sure you run,
+Some of these commands require the usage of the `occ` command line. Refer [here](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/occ_command.html) for more information. For a quick start after installing Memories, you can run,
 ```bash
-occ memories:index
+occ memories:index           # index existing photo files
+occ memories:video-setup     # set up video playback and transcoding
+occ memories:places-setup    # set up reverse geocoding
 ```
 
 ## Storage Support
