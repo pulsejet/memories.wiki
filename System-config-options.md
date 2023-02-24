@@ -1,16 +1,24 @@
 This is a list of all options in `config.php` that memories uses
 
-### Basic
+### General
 
 ```php
   // Path to exiftool binary
   'memories.exiftool' => '/var/www/html/apps/memories/exiftool-bin/exiftool-amd64-glibc',
 
   // Do not use packaged binaries of exiftool
+  // This requires perl to be available
   'memories.exiftool_no_local' => false,
 
   // Makes the memories instance readonly
   'memories.readonly' => false,
+
+  // Type of reverse geocoding planet database
+  // -1 => Unconfigured
+  //  0 => Disable
+  //  1 => MySQL / MariaDB
+  //  2 => PostgreSQL
+  'memories.gis_type' => -1,
 ```
 
 ### Transcoding
