@@ -45,3 +45,8 @@ DROP TABLE IF EXISTS memories_planet_geometry;
 DROP INDEX IF EXISTS memories_parent_mimetype ON oc_filecache;
 DELETE FROM oc_migrations WHERE app='memories';
 ```
+
+On Postgres, the syntax for dropping the index is:
+```sql
+DROP INDEX IF EXISTS memories_parent_mimetype;
+```
