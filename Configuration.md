@@ -7,6 +7,12 @@ occ memories:video-setup     # set up video playback and transcoding
 occ memories:places-setup    # set up reverse geocoding
 ```
 
+If you are using docker, make sure you run these commands with an interactive TTY. For example,
+```
+docker exec -it php occ memories:video-setup
+            ^^^  <-- this is required
+```
+
 ## Storage Support
 
 The app can work with external storage for photos. Just set the mountpoint as the timeline directory.
@@ -29,11 +35,6 @@ Memories bundles a [transcoding server](https://github.com/m1k1o/go-transcode) w
 
 ```bash
 occ memories:video-setup
-```
-
-If using docker, make sure the prompt is interactive
-```
-docker exec -it php occ memories:video-setup
 ```
 
 **Reboot the server** after reconfiguring.
