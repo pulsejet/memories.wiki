@@ -5,6 +5,8 @@ Some of these commands require the usage of the `occ` command line. Refer [here]
 occ memories:index           # index existing photo files
 occ memories:video-setup     # set up video playback and transcoding
 occ memories:places-setup    # set up reverse geocoding
+
+# NOTE: DO NOT use OCCWeb to run any command.
 ```
 
 If you are using docker, make sure you run these commands with an interactive TTY. For example,
