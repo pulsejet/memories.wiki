@@ -13,6 +13,10 @@ docker exec -it my_nc_container php occ memories:video-setup
             ^^^  <-- this is required
 ```
 
+You **DO NOT** need to set up a cron job or run `occ memories:index` periodically. Any subsequently
+uploaded files will be indexed automatically with hooks. In case you upload files externally and run
+`files:scan`, you do need to run `memories:index` again; this will only re-index the new files.
+
 ## Storage Support
 
 The app can work with external storage for photos. Just set the mountpoint as the timeline directory.
