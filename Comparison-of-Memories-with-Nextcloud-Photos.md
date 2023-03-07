@@ -17,5 +17,4 @@ Note: This list does not include _bugs_.
 
 ## Features in Photos missing in Memories
 
-1. Integration with Nextcloud mobile apps. Unfortunately Nextcloud does not provide a way to integrate thrid party apps into the native apps.
 1. Photos supports uploading photos directly, Memories does not support this function.
