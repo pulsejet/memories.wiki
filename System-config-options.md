@@ -23,28 +23,33 @@ This is a list of all options in `config.php` that memories uses
 
 ### Transcoding
 
+Note: the following are for **versions 4.12+**
+
 ```php
   // Disable transcoding
-  'memories.no_transcode' => false,
+  'memories.vod.disable' => false,
 
   // Hardware support for transcoding
-  'memories.qsv' => false,  // Transcode with VAAPI QSV
-  'memories.nvenc' => false,  // Transcode with NVIDIA NVENC
+  'memories.vod.vaapi' => false,  // Transcode with VA-API
+  'memories.vod.vaapi.low_power' => false, // Use low_power mode for VA-API
+
+  'memories.vod.nvenc' => false,  // Transcode with NVIDIA NVENC
+  'memories.vod.nvenc.temporal_aq' => false,
+  'memories.vod.nvenc.scale' => 'npp', // npp or cuda
 
   // Paths to ffmpeg and ffprobe binaries
-  'memories.ffmpeg_path' => '/usr/bin/ffmpeg',
-  'memories.ffprobe_path' => '/usr/bin/ffprobe',
+  'memories.vod.ffmpeg' => '/usr/bin/ffmpeg',
+  'memories.vod.ffprobe' => '/usr/bin/ffprobe',
 
   // Path to go-vod binary
-  'memories.transcoder' => '/var/www/html/apps/memories/exiftool-bin/go-vod-amd64',
+  'memories.vod.path' => '/var/www/html/apps/memories/exiftool-bin/go-vod-amd64',
 
   // Path to use for transcoded files (/tmp/go-vod/instanceid)
   // Make sure this has plenty of space
-  'memories.tmp_path' => '/tmp/my-dir',
+  'memories.vod.tempdir' => '/tmp/my-dir',
 
-  // Port to use for transcoding server
-  // Uses 127.0.0.1:47788 by default
-  'memories.govod_port' => 47788,
+  // Bind address to use for transcoding server
+  'memories.vod.bind' => '127.0.0.1:47788',
 
   // Set the default video quality for a first time user
   //    0 => Auto (default)
