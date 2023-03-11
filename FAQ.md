@@ -13,9 +13,10 @@ Yes.
 Yes.
 
 * **Why is it tied to Nextcloud? Isn't this a lot of overhead? Isn't PHP slow?**  
-1. Reinventing the wheel is pointless. If Memories was a dedicated app, that would mean re-implementing everything from automatic file upload to multi-user support and auth integrations. The maintenance overhead of such a codebase increases exponentially, all while completely unnecessary since someone else is maintaining the exact same things in another piece of software. Integrating with Nextcloud is what makes Memories sustainable.
-1. PHP and Nextcloud have become very fast over the last few years, and running both is very minimal overhead. Functions such as upgrading Nextcloud to newer versions is seamless especially when using Docker.
-1. The power of Memories is integration: the Nextcloud ecosystem provides tons of other apps for extending functionality.
+    1. Reinventing the wheel is pointless. If Memories was a dedicated app, that would mean re-implementing everything from automatic file upload to multi-user support and auth integrations. The maintenance overhead of such a codebase increases exponentially, all while completely unnecessary since someone else is maintaining the exact same things in another piece of software. Integrating with Nextcloud is what makes Memories sustainable.
+    1. PHP and Nextcloud have become very fast over the last few years, and running both is very minimal overhead. Functions such as upgrading Nextcloud 
+to newer versions is seamless especially when using Docker.
+    1. The power of Memories is integration: the Nextcloud ecosystem provides tons of other apps for extending functionality.
 
 * **Why doesn't it support `<some-feature>` such as XMP tags and advanced metadata editing?**  
 The target user of Memories is not a tech-savvy self-hoster. Most commonly used / available features will be given priority over advanced features, e.g. most useful for professionals / photographers / data hoarders. That doesn't mean to say these features will necessarily not be implemented.
