@@ -19,6 +19,12 @@ You **DO NOT** need to set up a cron job or run `occ memories:index` periodicall
 uploaded files will be indexed automatically with hooks. In case you upload files externally and run
 `files:scan`, you do need to run `memories:index` again; this will only re-index the new files.
 
+If you are migrating from Google Takeout, you may run the following command to move JSON metadata to EXIF.
+
+```bash
+occ memories:migrate-google-takeout
+```
+
 ## Storage Support
 
 The app can work with external storage for photos. Just set the mountpoint as the timeline directory.
