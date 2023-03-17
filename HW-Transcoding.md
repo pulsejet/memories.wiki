@@ -75,7 +75,7 @@ Finally, point Memories to the external go-vod instance. In `config.php`,
 ```
 
 
-## Docker installations
+## Docker installations (Internal Transcoder)
 If you use Docker, you need to:
 1. Pass the `/dev/dri` device to the container. In `docker-compose.yml`:
     ```yaml
