@@ -55,6 +55,10 @@ Note: the following are for **versions 4.12+**
   // If not specified, the bind address above will be used
   'memories.vod.connect' => '127.0.0.1:47788',
 
+  // Mark go-vod as external. If true, Memories will not attempt to
+  // start go-vod if it is not running already.
+  'memories.vod.external' => false,
+
   // Set the default video quality for a first time user
   //    0 => Auto (default)
   //   -1 => Original (max quality with transcoding)
