@@ -96,7 +96,7 @@ services:
       - ./go-vod.json:/app/config.json
 ```
 
-You need to create a config file for go-vod. You can get the current config file by running `occ memories video-setup --print-config`. Note that the ffmpeg and ffprobe paths as well as bind address must be set to the values below.
+You need to create a config file for go-vod. You can get the current config file by running `occ memories video-setup --print-config`. Note that the ffmpeg and ffprobe paths as well as bind address must be set to the values below. Note that you will need to configure hardware acceleration in this file.
 ```json
 {
     "bind": "0.0.0.0:47788",
@@ -104,6 +104,12 @@ You need to create a config file for go-vod. You can get the current config file
     "ffprobe": "\/usr\/local\/bin\/ffprobe",
     "tempdir": "\/tmp\/go-vod"
 }
+```
+
+Finally, point Memories to the external go-vod instance. In `config.php`,
+```php
+  'memories.vod.external' => true,
+  'memories.vod.connect' => 'go-vod:47788',
 ```
 
 ## Building drivers and FFmpeg from source
