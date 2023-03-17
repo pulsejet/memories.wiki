@@ -24,6 +24,8 @@ In the directory with the `docker-compose.yml` file, run,
 git clone https://github.com/pulsejet/go-vod
 ```
 
+If you are using docker compose, configure a service to start go-vod with the correct devices and filesystem structure. Otherwise, manually start the container with these parameters.
+
 ```yaml
 # docker-compose.yml
 
