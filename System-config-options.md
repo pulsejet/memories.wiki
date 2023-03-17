@@ -48,9 +48,12 @@ Note: the following are for **versions 4.12+**
   // Make sure this has plenty of space
   'memories.vod.tempdir' => '/tmp/my-dir',
 
-  // Bind address to use for transcoding server
-  // The port part will be used to connect (127.0.0.1:{port})
+  // Bind address to use when starting the transcoding server
   'memories.vod.bind' => '127.0.0.1:47788',
+
+  // Address used to connect to the transcoding server
+  // If not specified, the bind address above will be used
+  'memories.vod.connect' => '127.0.0.1:47788',
 
   // Set the default video quality for a first time user
   //    0 => Auto (default)
