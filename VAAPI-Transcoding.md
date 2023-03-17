@@ -63,6 +63,49 @@ You can add the following to the `docker-compose.yml` file to install the driver
       - INSTALL_PACKAGES=libva|libva-intel-driver|intel-media-driver|mesa-va-gallium
 ```
 
+## External Transcoder
+
+It may be easier to run the transcoder (go-vod) in a separate docker image containing ffmpeg and hardware acceleration dependencies. For this, you need to clone the [go-vod](https://github.com/pulsejet/go-vod) repository and build the docker image. The you need to change the vod connect address and mark go-vod as external (Memories v4.13+). The important requirement for running go-vod externally is that the file structure must be exactly same for the target video files.
+
+In the directory with the `docker-compose.yml` file, run,
+
+```bash
+git clone https://github.com/pulsejet/go-vod
+```
+
+```yaml
+# docker-compose.yml
+
+services:
+  app:
+    image: nextcloud
+    restart: always
+    depends_on:
+      - db
+      - redis
+    volumes:
+      - ncdata:/var/www/html
+
+   go-vod:
+     build: ./go-vod
+     restart: always
+     devices:
+      - /dev/dri:/dev/dri
+     volumes:
+      - ncdata:/var/www/html:ro
+      - ./go-vod.json:/app/config.json
+```
+
+You need to create a config file for go-vod. You can get the current config file by running `occ memories video-setup --print-config`. Note that the ffmpeg and ffprobe paths as well as bind address must be set to the values below.
+```json
+{
+    "bind": "0.0.0.0:47788",
+    "ffmpeg": "\/usr\/local\/bin\/ffmpeg",
+    "ffprobe": "\/usr\/local\/bin\/ffprobe",
+    "tempdir": "\/tmp\/go-vod"
+}
+```
+
 ## Building drivers and FFmpeg from source
 
 In some cases, you may need to build the drivers and `ffmpeg` from source. For example, the available version of the media driver for the current debian image used by Nextcloud only supports upto Ice Lake CPUs. [This recipe](https://gist.github.com/pulsejet/4d81c1356703b2c8ba19c1ca9e6f6e50) might be useful.
