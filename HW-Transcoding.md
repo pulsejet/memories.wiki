@@ -1,22 +1,8 @@
-Newer Intel processors come with a feature called QuickSync that can significantly boost transcoding performance (4-5x improvement over x264 is common). QuickSync can be used for hardware accelerated transcoding using the VAAPI in ffmpeg.
-
-To configure VAAPI, you need to have `/dev/dri` available to the Nextcloud instance with the `www-data` in the group owning the drivers. You also need the correct drivers and a compatible version of ffmpeg installed.
-
-Ubuntu:
-```bash
-sudo apt-get update
-sudo apt-get install -y intel-media-va-driver-non-free ffmpeg
-```
-
-Alpine:
-```bash
-apk update
-apk add --no-cache bash ffmpeg libva-utils libva-vdpau-driver libva-intel-driver intel-media-driver mesa-va-gallium
-```
+Memories supports transcoding acceleration with VA-API and NVENC.
 
 ## External Transcoder (Recommended)
 
-It may be easier to run the transcoder (go-vod) in a separate docker image containing ffmpeg and hardware acceleration dependencies. For this, you need to clone the [go-vod](https://github.com/pulsejet/go-vod) repository and build the docker image. Then you need to change the vod connect address and mark go-vod as external (Memories v4.13+). The important requirement for running go-vod externally is that the file structure must be exactly same for the target video files.
+If you plan to use hardware transcoding, it may be easier to run the transcoder (go-vod) in a separate docker image containing ffmpeg and hardware acceleration dependencies. For this, you need to clone the [go-vod](https://github.com/pulsejet/go-vod) repository and build the docker image. Then you need to change the vod connect address and mark go-vod as external (Memories v4.13+). The important requirement for running go-vod externally is that the file structure must be exactly same for the target video files.
 
 In the directory with the `docker-compose.yml` file, run,
 
@@ -74,8 +60,25 @@ Finally, point Memories to the external go-vod instance. In `config.php`,
   'memories.vod.connect' => 'go-vod:47788',
 ```
 
+## VA-API
 
-## Docker installations (Internal Transcoder)
+Newer Intel processors come with a feature called QuickSync that can significantly boost transcoding performance (4-5x improvement over x264 is common). QuickSync can be used for hardware accelerated transcoding using the VA-API in ffmpeg.
+
+To configure VAAPI, you need to have `/dev/dri` available to the Nextcloud instance with the `www-data` in the group owning the drivers. You also need the correct drivers and a compatible version of ffmpeg installed.
+
+Ubuntu:
+```bash
+sudo apt-get update
+sudo apt-get install -y intel-media-va-driver-non-free ffmpeg
+```
+
+Alpine:
+```bash
+apk update
+apk add --no-cache bash ffmpeg libva-utils libva-vdpau-driver libva-intel-driver intel-media-driver mesa-va-gallium
+```
+
+### Docker installations (Internal Transcoder)
 If you use Docker, you need to:
 1. Pass the `/dev/dri` device to the container. In `docker-compose.yml`:
     ```yaml
@@ -113,7 +116,7 @@ If you use Docker, you need to:
     ```
 1. Check the output of `/tmp/go-vod/<instance-id>.log` if playback has issues
 
-## linuxserver/nextcloud image
+### linuxserver/nextcloud image
 
 You can add the following to the `docker-compose.yml` file to install the drivers:
 ```yaml
@@ -124,7 +127,7 @@ You can add the following to the `docker-compose.yml` file to install the driver
       - INSTALL_PACKAGES=libva|libva-intel-driver|intel-media-driver|mesa-va-gallium
 ```
 
-## Building drivers and FFmpeg from source
+### Building drivers and FFmpeg from source
 
 In some cases, you may need to build the drivers and `ffmpeg` from source. For example, the available version of the media driver for the current debian image used by Nextcloud only supports upto Ice Lake CPUs. [This recipe](https://gist.github.com/pulsejet/4d81c1356703b2c8ba19c1ca9e6f6e50) might be useful.
 
