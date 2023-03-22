@@ -105,4 +105,5 @@ occ memories:migrate-google-takeout
 
 - For optimal performance, enable HTTP/2 on your reverse proxy (nginx/apache)
 - Make sure your server timezone is configured correctly. If a photo does not contain an Exif date, the server time is used.
+- Perform additional server tuning for Nextcloud. See [the docs](https://docs.nextcloud.com/server/24/admin_manual/installation/server_tuning.html).
 - The archive feature moves photos to a separate folder called `.archive` at the root of your timeline. You can, for example, mount this folder to a cold storage.
