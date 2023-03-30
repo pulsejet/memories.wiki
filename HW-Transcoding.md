@@ -64,6 +64,8 @@ Finally, point Memories to the external go-vod instance. In `config.php`,
 
 Newer Intel processors come with a feature called QuickSync that can significantly boost transcoding performance (4-5x improvement over x264 is common). QuickSync can be used for hardware accelerated transcoding using the VA-API in ffmpeg.
 
+Note: VA-API acceleration may also work with some AMD GPUs.
+
 To configure VAAPI, you need to have `/dev/dri` available to the Nextcloud instance with the `www-data` in the group owning the drivers. You also need the correct drivers and a compatible version of ffmpeg installed.
 
 Ubuntu:
