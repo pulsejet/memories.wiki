@@ -41,26 +41,18 @@ To enable support for high resolution images, you need to update Nextcloud's `co
 
 Memories bundles a [transcoding server](https://github.com/m1k1o/go-transcode) with HLS capabilites for adaptive streaming. You need to configure transcoding to be able to play any videos. HLS enables the browser to download the video as small chunks and in resolutions adaptive to the connection speed. As a result, this is usually expected to have a major boost in video experience and performance.
 
-```bash
-occ memories:video-setup
-```
-
-**Reboot the server** after reconfiguring.
+You can configure transcoding from the admin panel. Make sure to test all settings carefully on different kinds of videos.
 
 Read the following considerations carefully regarding transcoding:
-1. In general, transcoding can be very compute intensive. If you run Nextcloud on an RPi, it might not work for you.
-1. If you use external storage, transcoding might be very slow or not work at all. In this case, run setup again to disable it.
-1. Make sure there is a lot of space available in `/tmp` for the transcoded files. You may want to periodically clear the caches at `/tmp/transcoder/data` and `/tmp/transcoder/cache` if these get too large.
-1. If transcoding fails, the video player will fall back to the original video stream. Check the output of `/tmp/go-vod.log`
-1. For (much) better performance, you may configure the transcoder to use Intel QuickSync on compatible CPUs, or GPU encoding on NVIDIA GPUs (v4.9.0+). See [this page](https://github.com/pulsejet/memories/wiki/HW-Transcoding).
+1. In general, transcoding can be very compute intensive. If you run Nextcloud on an RPi, it will not work for you.
+1. If you use external storage, transcoding might be very slow or not work at all. In this case, you should disable it.
+1. Make sure there is a lot of space available in `/tmp` for the transcoded files.
+1. If transcoding fails, the video player will fall back to the original video stream. Check the output of `/tmp/go-vod/<instanceid>.log`
+1. For better performance, you may configure the transcoder to use hardware acceleration. See [this page](https://github.com/pulsejet/memories/wiki/HW-Transcoding).
 
 ## Reverse Geocoding
 
-Memories (v4.11+) supports reverse geocoding to find the location of photos. To set up geocoding you need to download the planet boundary dataset and store it in the database. This works only on MySQL/MariaDB/Postgres (no SQLite support). To set up, run
-
-```
-occ memories:places-setup
-```
+Memories supports reverse geocoding to find the location of photos. To set up geocoding you need to download the planet boundary dataset and store it in the database. This works only on MySQL/MariaDB/Postgres (no SQLite support). To set up, go to the admin panel. Note that all your files will be re-indexed after downloading the planet database.
 
 ## Recommended Apps
 
@@ -106,6 +98,6 @@ occ memories:migrate-google-takeout
 ## Other Configuration
 
 - For optimal performance, enable HTTP/2 on your reverse proxy (nginx/apache)
-- Make sure your server timezone is configured correctly. If a photo does not contain an Exif date, the server time is used.
-- Perform additional server tuning for Nextcloud. See [the docs](https://docs.nextcloud.com/server/24/admin_manual/installation/server_tuning.html).
+- Make sure your server timezone is configured correctly. If a photo does not contain an EXIF date, the server time is used.
+- Perform additional server tuning for Nextcloud. See [the docs](https://docs.nextcloud.com/server/latest/admin_manual/installation/server_tuning.html).
 - The archive feature moves photos to a separate folder called `.archive` at the root of your timeline. You can, for example, mount this folder to a cold storage.
