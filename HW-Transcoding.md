@@ -32,29 +32,9 @@ services:
       - /dev/dri:/dev/dri
      volumes:
       - ncdata:/var/www/html:ro
-      - ./go-vod.json:/app/config.json
 ```
 
-You need to create a config file for go-vod. You can get the current config file by running `occ memories video-setup --print-config`. Note that the ffmpeg and ffprobe paths as well as bind address must be set to the values below. Note that you will need to configure hardware acceleration in this file.
-
-Note: If your Nextcloud container does not have the correct dependencies for hardware acceleration, then video-setup will not properly detect it. In this case you must configure it manually in the go-vod config JSON file.
-
-```json
-{
-    "bind": "0.0.0.0:47788",
-    "ffmpeg": "\/usr\/local\/bin\/ffmpeg",
-    "ffprobe": "\/usr\/local\/bin\/ffprobe",
-    "tempdir": "\/tmp\/go-vod"
-
-    "vaapi": false,
-    "vaapiLowPower": false,
-    "nvenc": false,
-    "nvencTemporalAQ": false,
-    "nvencScale": "npp"
-}
-```
-
-Finally, point Memories to the external go-vod instance. In `config.php`,
+Finally, point Memories to the external go-vod instance. In the admin interface, set go-vod to external and configure the connect URL to `go-vod:47788`. Alternatively, add the following configuration to `config.php`:
 ```php
   'memories.vod.external' => true,
   'memories.vod.connect' => 'go-vod:47788',
