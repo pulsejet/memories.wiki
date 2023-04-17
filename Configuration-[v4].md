@@ -8,3 +8,11 @@ occ memories:places-setup    # set up reverse geocoding
 
 # NOTE: DO NOT use OCCWeb to run any command.
 ```
+
+## Video Transcoding
+
+```bash
+occ memories:video-setup
+```
+
+**Reboot the server** after reconfiguring.
