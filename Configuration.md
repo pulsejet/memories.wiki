@@ -1,23 +1,25 @@
 This page contains some extra configuration options and apps that you might want to install for full functionality of memories.
 
-Some of these commands require the usage of the `occ` command line. Refer [here](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/occ_command.html) for more information. For a quick start after installing Memories, you can run,
+Starting with v5.0.0 (for v4.x refer [here](https://github.com/pulsejet/memories/wiki/Configuration-%5Bv4%5D)), you can fully configure memories using the admin panel. With an admin account in Nextcloud, go to `Settings -> Memories`. Memories runs a background indexing job to extract EXIF metadata from photos and videos, as well as immediately on every upload.
+
+If you just installed memories and want to speed up indexing, run the following commands. For usage of the `occ` command line, refer [here](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/occ_command.html) for more information.
+
 ```bash
-occ memories:index           # index existing photo files
-occ memories:video-setup     # set up video playback and transcoding
 occ memories:places-setup    # set up reverse geocoding
+occ memories:index           # index existing photo files (can run in parallel, refer to admin panel)
 
 # NOTE: DO NOT use OCCWeb to run any command.
 ```
 
 If you are using docker, make sure you run these commands with an interactive TTY. For example,
 ```bash
-docker exec -it my_nc_container php occ memories:video-setup
+docker exec -it my_nc_container php occ memories:index
             ^^^  <-- this is required
 ```
 
-You **DO NOT** need to set up a cron job or run `occ memories:index` periodically. Any subsequently
-uploaded files will be indexed automatically with hooks. In case you upload files externally and run
-`files:scan`, you do need to run `memories:index` again; this will only re-index the new files.
+You **DO NOT** need to set up a cron job or run `occ memories:index` periodically, since this is handled internally.
+Any subsequently uploaded files will be indexed automatically with hooks. In case you upload files externally and run
+`files:scan`, the background job will index these files.
 
 ## Storage Support
 
