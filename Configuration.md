@@ -19,7 +19,7 @@ docker exec -it my_nc_container php occ memories:index
 
 You **DO NOT** need to set up a cron job or run `occ memories:index` periodically, since this is handled internally.
 Any subsequently uploaded files will be indexed automatically with hooks. In case you upload files externally and run
-`files:scan`, the background job will index these files.
+`files:scan`, the background job will index these files. Make sure Nextcloud cron is configured correctly.
 
 ## Storage Support
 
