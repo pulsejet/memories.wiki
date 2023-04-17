@@ -5,7 +5,7 @@ Starting with v5.0.0 (for v4.x refer [here](https://github.com/pulsejet/memories
 If you just installed memories and want to speed up indexing, run the following commands. For usage of the `occ` command line, refer [here](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/occ_command.html) for more information.
 
 ```bash
-occ memories:places-setup    # set up reverse geocoding
+occ memories:places-setup    # set up reverse geocoding, will force re-indexing
 occ memories:index           # index existing photo files (can run in parallel, refer to admin panel)
 
 # NOTE: DO NOT use OCCWeb to run any command.
