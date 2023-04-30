@@ -1,3 +1,7 @@
+## The wiki has moved to https://pulsejet.github.io/memories/
+
+**The information below may be outdated**
+
 This is a list of all options in `config.php` that memories uses
 
 ### General
