@@ -1,3 +1,1 @@
-Welcome to the Memories wiki!
-
-This  wiki contains information for further configuration for best results.
+The wiki has moved to https://pulsejet.github.io/memories/
