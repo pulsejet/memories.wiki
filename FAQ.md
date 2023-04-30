@@ -1,3 +1,7 @@
+## The wiki has moved to https://pulsejet.github.io/memories/
+
+**The information below may be outdated**
+
 A list of commonly asked questions.
 
 * **How is it different from the default Nextcloud Photos app?**  
