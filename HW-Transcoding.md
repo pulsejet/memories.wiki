@@ -1,3 +1,7 @@
+## The wiki has moved to https://pulsejet.github.io/memories/
+
+**The information below may be outdated**
+
 Memories supports transcoding acceleration with VA-API and NVENC.
 
 ## External Transcoder (Recommended)
