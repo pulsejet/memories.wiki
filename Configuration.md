@@ -1,3 +1,7 @@
+## The wiki has moved to https://pulsejet.github.io/memories/
+
+**The information below may be outdated**
+
 This page contains some extra configuration options and apps that you might want to install for full functionality of memories.
 
 Starting with v5.0.0 (for v4.x refer [here](https://github.com/pulsejet/memories/wiki/Configuration-%5Bv4%5D)), you can fully configure memories using the admin panel. With an admin account in Nextcloud, go to `Settings -> Memories`. Memories runs a background indexing job to extract EXIF metadata from photos and videos, as well as immediately on every upload.
