@@ -1,4 +1,4 @@
-## The wiki has moved to https://pulsejet.github.io/memories/
+## The wiki has moved to https://memories.gallery/
 
 **The information below may be outdated**
 
